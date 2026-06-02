@@ -1,0 +1,48 @@
+body {
+    background: #10141a;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.video-box {
+    margin: 10px auto;
+    border: 3px solid #00ffea;
+    border-radius: 8px;
+    width: 640px;
+    height: 480px;
+}
+
+.video {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+.panel {
+    background: #18222c;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+.panel.danger {
+    background: #361919;
+    border: 1px solid #ff4a4a;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 18px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 6px;
+    border: none;
+    background: #00ffaa;
+}
